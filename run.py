@@ -3,7 +3,7 @@ from aiogram import Bot, Dispatcher
 from handlers import handlers_router
 from defauld_btn import defauld_btn_router
 
-API_TOKEN = "8692658754:AAEvKns2KB0LpjsRyqPVv020v1XPQxpsEtw"
+API_TOKEN = "8639993516:AAGa256nZVSG28LkYFIDQikGhlztbEaeGlI"
 
 dp = Dispatcher()
 bot = Bot(token=API_TOKEN)
